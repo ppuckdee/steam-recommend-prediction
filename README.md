@@ -6,7 +6,7 @@ DSC 256, Assignment 2, Fall 2026.
 
 ## Team
 
-Juan Mo, Nick Puckdee, Snigdha Tiwari, Noopur
+Juan Mo, Nick Puckdee, Snigdha Tiwari, Noopur chowdhary
 
 ## Data
 
