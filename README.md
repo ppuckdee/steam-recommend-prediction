@@ -2,7 +2,7 @@
 
 We predict whether a Steam reviewer recommends a game, using the review text plus the user and the game.
 
-CSE 158 / 258 · MGTA 461 · DSC 256, Assignment 2, Fall 2026.
+DSC 256, Assignment 2, Fall 2026.
 
 ## Team
 
