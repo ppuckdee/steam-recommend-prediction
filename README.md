@@ -27,6 +27,4 @@ We compared ten models using balanced error rate (BER, lower is better).
 
 ## Files
 
-- `workbook.ipynb`: notebook with code and results
-- `workbook.html`: the notebook as HTML
-- `Steam_Reviews_Assignment2.pptx`: slides
+- `workbook.html`: the full notebook with code, results and discussion. Download it and open it in a browser to view.
